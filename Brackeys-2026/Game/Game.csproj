@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <EnableDefaultItems>false</EnableDefaultItems>
+        <TargetFramework>net8.0</TargetFramework>
+        <IsTrimmable Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsTrimmable>
+        <ProjectGuid>A4524F89-C5DF-48B0-90F1-58920AD7A3E6</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <RootNamespace>Brackeys_2026</RootNamespace>
+        <AssemblyName>QueryTestGame</AssemblyName>
+        <DefineConstants>$(DefineConstants);</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MonoGame.Extended" Version="6.1.1" />
+        <PackageReference Include="MonoGame.Extended.Content.Pipeline" Version="6.1.1" />
+        <PackageReference Include="nkast.Xna.Framework" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Content" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Graphics" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Audio" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Media" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Input" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Game" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Devices" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.Storage" Version="4.2.9001"/>
+        <PackageReference Include="nkast.Xna.Framework.XR" Version="4.2.9001"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="Brackeys-2026Game.cs"/>
+    </ItemGroup>
+
+</Project>

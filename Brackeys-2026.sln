@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web", "Brackeys-2026\Web\Web.csproj", "{968A56EF-B141-487B-81B9-4626CC554EA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game", "Brackeys-2026\Game\Game.csproj", "{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desktop", "Brackeys-2026\Desktop\Desktop.csproj", "{BC3F46A1-602C-4B42-A7BC-6FABF8513281}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{968A56EF-B141-487B-81B9-4626CC554EA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{968A56EF-B141-487B-81B9-4626CC554EA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{968A56EF-B141-487B-81B9-4626CC554EA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{968A56EF-B141-487B-81B9-4626CC554EA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC3F46A1-602C-4B42-A7BC-6FABF8513281}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC3F46A1-602C-4B42-A7BC-6FABF8513281}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC3F46A1-602C-4B42-A7BC-6FABF8513281}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC3F46A1-602C-4B42-A7BC-6FABF8513281}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
