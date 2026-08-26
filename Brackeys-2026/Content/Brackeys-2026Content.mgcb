@@ -3,6 +3,7 @@
 
 /outputDir:bin/$(Platform)
 /intermediateDir:obj/$(Platform)
+/platform:Windows
 /config:
 /profile:Reach
 /compress:False
@@ -11,4 +12,9 @@
 
 
 #---------------------------------- Content ---------------------------------#
+
+#begin Sprites/player.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Sprites/player.png
 

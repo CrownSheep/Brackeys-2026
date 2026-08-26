@@ -30,6 +30,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="Humper" Version="0.5.8" />
         <PackageReference Include="MonoGame.Extended" Version="6.1.1" />
         <PackageReference Include="MonoGame.Extended.Content.Pipeline" Version="6.1.1" />
         <PackageReference Include="nkast.Xna.Framework" Version="4.2.9001"/>
@@ -52,7 +53,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <KniContentReference Include="..\Brackeys-2026Content\Brackeys-2026Content.mgcb">
+        <KniContentReference Include="..\Content\Brackeys-2026Content.mgcb">
             <Link>Content\Brackeys-2026Content.mgcb</Link>
         </KniContentReference>
     </ItemGroup>

@@ -10,7 +10,7 @@ using Microsoft.Xna.Framework.Input.Touch;
 namespace Brackeys_2026
 {
     /// <inheritdoc/>
-    public class PlatformBrackeys_2026Game : Brackeys2026Game
+    public class PlatformBrackeys_2026Game : Game1
     {
         public PlatformBrackeys_2026Game() : base()
         {

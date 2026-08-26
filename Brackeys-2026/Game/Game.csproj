@@ -12,6 +12,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="Humper" Version="0.5.8" />
         <PackageReference Include="MonoGame.Extended" Version="6.1.1" />
         <PackageReference Include="MonoGame.Extended.Content.Pipeline" Version="6.1.1" />
         <PackageReference Include="nkast.Xna.Framework" Version="4.2.9001"/>
@@ -27,7 +28,14 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Compile Include="Brackeys-2026Game.cs"/>
+        <Compile Include="Entities\Enums\FacingDirection.cs" />
+        <Compile Include="Entities\Enums\SymptomType.cs" />
+        <Compile Include="Entities\Enums\TestType.cs" />
+        <Compile Include="Entities\Player.cs" />
+        <Compile Include="Game1.cs" />
+        <Compile Include="Entities\ICollidable.cs" />
+        <Compile Include="Entities\IGameEntity.cs" />
+        <Compile Include="Entities\Managers\EntityManager.cs" />
     </ItemGroup>
 
 </Project>
