@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="10" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="26">
+ <tileset firstgid="1" source="couch.tsx"/>
+ <tileset firstgid="2" source="coffee_table.tsx"/>
+ <tileset firstgid="3" source="TV.tsx"/>
+ <tileset firstgid="4" source="room_tileset.tsx"/>
+ <layer id="1" name="Floor" width="10" height="11">
+  <data encoding="csv">
+5,5,5,5,0,0,5,5,5,5,
+5,5,5,5,0,0,5,5,5,5,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4,
+4,4,4,4,4,4,4,4,4,4
+</data>
+ </layer>
+ <objectgroup id="6" name="Props">
+  <object id="9" gid="1" x="0" y="154" width="61" height="50"/>
+  <object id="10" gid="2" x="30" y="151" width="32" height="19"/>
+  <object id="12" gid="3" x="16" y="176" width="39" height="5"/>
+ </objectgroup>
+ <objectgroup id="2" name="Collisions">
+  <object id="15" x="30.5" y="139.125" width="29.4249" height="7.5"/>
+  <object id="17" x="0.25" y="112" width="55.9091" height="9.625"/>
+  <object id="18" x="0.125" y="121.875" width="15.125" height="25.625"/>
+ </objectgroup>
+</map>

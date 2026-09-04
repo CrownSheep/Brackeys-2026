@@ -1,4 +1,4 @@
-﻿namespace Brackeys_2026.Entities.Enums;
+﻿namespace Brackeys_2026.Enums;
 
 public enum FacingDirection
 {

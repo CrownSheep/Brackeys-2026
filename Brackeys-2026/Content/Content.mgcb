@@ -1,0 +1,61 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:Windows
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+/reference:Pipeline\KNI.Extended.Content.Pipeline.dll
+
+#---------------------------------- Content ---------------------------------#
+
+#begin Fonts/Default.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:Fonts/Default.spritefont
+
+#begin Maps/TV.tsx
+/importer:TilemapTilesetImporter
+/processor:TilemapTilesetProcessor
+/build:Maps/TV.tsx
+
+#begin Maps/coffee_table.tsx
+/importer:TilemapTilesetImporter
+/processor:TilemapTilesetProcessor
+/build:Maps/coffee_table.tsx
+
+#begin Maps/couch.tsx
+/importer:TilemapTilesetImporter
+/processor:TilemapTilesetProcessor
+/build:Maps/couch.tsx
+
+#begin Maps/room.tmx
+/importer:TiledTilemapImporter
+/processor:TilemapProcessor
+/build:Maps/room.tmx
+
+#begin Maps/room_tileset.tsx
+/importer:TilemapTilesetImporter
+/processor:TilemapTilesetProcessor
+/build:Maps/room_tileset.tsx
+
+#begin Sprites/map.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Sprites/map.png
+
+#begin Sprites/npc.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Sprites/npc.png
+
+#begin Sprites/player.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Sprites/player.png
+

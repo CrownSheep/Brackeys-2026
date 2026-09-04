@@ -5,17 +5,10 @@ VisualStudioVersion = 17.14.36930.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Brackeys-2026.Platforms", "Brackeys-2026.Platforms", "{345D4F79-2B67-45FF-9D8E-9912F7D346C4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.Game", "Brackeys-2026.Game\Brackeys-2026.Game.csproj", "{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game", "Brackeys-2026.Game\Brackeys-2026.Game.csproj", "{A4524F89-C5DF-48B0-90F1-58920AD7A3E6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desktop", "Brackeys-2026.SDL2.GL\Brackeys-2026.SDL2.GL.csproj", "{BC3F46A1-602C-4B42-A7BC-6FABF8513281}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.Android.GL", "Brackeys-2026.Android.GL\Brackeys-2026.Android.GL.csproj", "{059750EC-89AD-4195-B067-FC801B4C1859}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.Oculus.GL", "Brackeys-2026.Oculus.GL\Brackeys-2026.Oculus.GL.csproj", "{835E0569-17CC-4BA2-80A6-D1B413167343}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.WinForms.DX11", "Brackeys-2026.WinForms.DX11\Brackeys-2026.WinForms.DX11.csproj", "{9ECE3CE5-03AE-4912-A728-21F9484C8BF0}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.SDL2.GL", "Brackeys-2026.SDL2.GL\Brackeys-2026.SDL2.GL.csproj", "{BC3F46A1-602C-4B42-A7BC-6FABF8513281}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brackeys-2026.Blazor.GL", "Brackeys-2026.Blazor.GL\Brackeys-2026.Blazor.GL.csproj", "{968A56EF-B141-487B-81B9-4626CC554EA7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web", "Brackeys-2026.Blazor.GL\Brackeys-2026.Blazor.GL.csproj", "{968A56EF-B141-487B-81B9-4626CC554EA7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

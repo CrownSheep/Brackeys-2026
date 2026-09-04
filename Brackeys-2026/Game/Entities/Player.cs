@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using Brackeys_2026.Entities.Enums;
+using Brackeys_2026.Enums;
 using Humper;
 using Humper.Responses;
 using Microsoft.Xna.Framework;
@@ -11,23 +11,25 @@ namespace Brackeys_2026.Entities;
 
 public class Player : IGameEntity
 {
-    private const float MOVE_SPEED = 50f;
-    private const float FRAME_TIME = 0.2f;
-    private const int FRAMES_PER_DIRECTION = 4;
-    private const int FOOT_HEIGHT = 10;
-
+    private const float MoveSpeed = 30f;
+    private const float FrameTime = 0.17f;
+    private const int FramesPerDirection = 4;
+    private const int FootHeight = 10;
+    
     public int DrawOrder { get; private set; }
-    public Vector2 Position => new Vector2(box.X, box.Y - (frameHeight - FOOT_HEIGHT));
+    public Vector2 Position => new Vector2(_box.X, _box.Y - (_frameHeight - FootHeight));
     public FacingDirection Facing { get; private set; } = FacingDirection.Down;
     public bool IsMoving { get; private set; }
-
-    private readonly IBox box;
-
-    private readonly Texture2D spriteSheet;
-    private readonly int frameWidth;
-    private readonly int frameHeight;
-    private int currentFrame;
-    private float animationTimer;
+    
+    public bool IsBlendingIn { get; private set; }
+    
+    private readonly IBox _box;
+    
+    private readonly Texture2D _spriteSheet;
+    private readonly int _frameWidth;
+    private readonly int _frameHeight;
+    private int _currentFrame;
+    private float _animationTimer;
     
     private static readonly Dictionary<FacingDirection, int> DirectionRow = new Dictionary<FacingDirection, int>
     {
@@ -39,34 +41,36 @@ public class Player : IGameEntity
 
     public Player(World world, Texture2D spriteSheet, Vector2 startPosition, int frameWidth = 16, int frameHeight = 32)
     {
-        this.spriteSheet = spriteSheet ?? throw new ArgumentNullException(nameof(spriteSheet));
-        this.frameWidth = frameWidth;
-        this.frameHeight = frameHeight;
+        _spriteSheet = spriteSheet ?? throw new ArgumentNullException(nameof(spriteSheet));
+        _frameWidth = frameWidth;
+        _frameHeight = frameHeight;
         
-        float boxWidth = frameWidth * 0.6f;
+        float boxWidth = frameWidth;
         float boxX = startPosition.X + (frameWidth - boxWidth) / 2f;
-        float boxY = startPosition.Y + frameHeight - FOOT_HEIGHT;
+        float boxY = startPosition.Y + frameHeight - FootHeight;
 
-        box = world.Create(boxX, boxY, boxWidth, FOOT_HEIGHT);
+        _box = world.Create(boxX, boxY, boxWidth, FootHeight);
     }
 
     public void Update(GameTime gameTime)
     {
         float dt = (float)gameTime.ElapsedGameTime.TotalSeconds;
 
-        Vector2 direction = ReadInput();
+        IsBlendingIn = Keyboard.GetState().IsKeyDown(Keys.Space);
+
+        Vector2 direction = IsBlendingIn ? Vector2.Zero : ReadInput();
         IsMoving = direction != Vector2.Zero;
 
         if (IsMoving)
         {
             direction.Normalize();
             UpdateFacing(direction);
-            Move(direction * MOVE_SPEED * dt);
+            Move(direction * MoveSpeed * dt);
         }
 
         UpdateAnimation(dt);
         
-        DrawOrder = (int)(box.Y + box.Height);
+        DrawOrder = (int)(_box.Y + _box.Height);
     }
 
     private Vector2 ReadInput()
@@ -95,34 +99,43 @@ public class Player : IGameEntity
         if (delta == Vector2.Zero)
             return;
 
-        float targetX = box.X + delta.X;
-        float targetY = box.Y + delta.Y;
+        float targetX = _box.X + delta.X;
+        float targetY = _box.Y + delta.Y;
         
-        box.Move(targetX, targetY, (collision) => CollisionResponses.Slide);
+        _box.Move(targetX, targetY, (collision) => CollisionResponses.Slide);
     }
 
     private void UpdateAnimation(float dt)
     {
         if (!IsMoving)
         {
-            currentFrame = 0;
-            animationTimer = 0f;
+            _currentFrame = 0;
+            _animationTimer = 0f;
             return;
         }
 
-        animationTimer += dt;
-        if (animationTimer >= FRAME_TIME)
+        _animationTimer += dt;
+        if (_animationTimer >= FrameTime)
         {
-            animationTimer -= FRAME_TIME;
-            currentFrame = (currentFrame + 1) % FRAMES_PER_DIRECTION;
+            _animationTimer -= FrameTime;
+            _currentFrame = (_currentFrame + 1) % FramesPerDirection;
         }
     }
 
     public void Draw(SpriteBatch spriteBatch, GameTime gameTime)
     {
         int row = DirectionRow[Facing];
-        var sourceRect = new Rectangle(currentFrame * frameWidth, row * frameHeight, frameWidth, frameHeight);
+        var sourceRect = new Rectangle(_currentFrame * _frameWidth, row * _frameHeight, _frameWidth, _frameHeight);
 
-        spriteBatch.Draw(spriteSheet, Position, sourceRect, Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
+        spriteBatch.Draw(
+            _spriteSheet,
+            Position,
+            sourceRect,
+            Color.White,
+            0f,
+            Vector2.Zero,
+            1f,
+            SpriteEffects.None,
+            0f);
     }
 }
